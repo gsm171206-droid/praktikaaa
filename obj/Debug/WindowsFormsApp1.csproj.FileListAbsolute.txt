@@ -1,0 +1,16 @@
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\baza_dannyh.accdb
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.AddForm.resources
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.AddForm2.resources
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form2.resources
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.SearchForm.resources
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.SearchForm2.resources
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+E:\Учебная практика\Самир\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
